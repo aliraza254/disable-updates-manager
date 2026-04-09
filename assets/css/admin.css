@@ -1,0 +1,10 @@
+.dpum-plugin {
+    display: inline-block;
+    margin: 6px 0;
+}
+
+.dpum-plugin .version {
+    color: #777;
+    font-size: 12px;
+    margin-left: 5px;
+}
